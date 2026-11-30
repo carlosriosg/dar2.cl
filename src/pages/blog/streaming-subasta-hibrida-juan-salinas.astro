@@ -1,0 +1,300 @@
+---
+import Base from '../../layouts/Base.astro';
+import BlogRelacionados from '../../components/BlogRelacionados.astro';
+import Picture from '../../components/Picture.astro';
+import TTSPlayer from '../../components/TTSPlayer.astro';
+
+const breadcrumbs = [
+  { name: 'Inicio', url: 'https://dar2.cl/' },
+  { name: 'Blog', url: 'https://dar2.cl/blog/' },
+  { name: 'Streaming de Subastas Híbridas: Caso Juan Salinas Arte', url: 'https://dar2.cl/blog/streaming-subasta-hibrida-juan-salinas/' },
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Streaming de Subastas Híbridas: Caso Juan Salinas Arte",
+  "description": "Descubre cómo DAR2 creó una plataforma de subastas online y streaming en vivo para 198 lotes de arte con Juan Salinas Lyon en Santiago.",
+  "image": "https://dar2.cl/images/blog/streaming-subasta-hibrida-juan-salinas.png",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "author": { "@id": "https://dar2.cl/#person" },
+  "publisher": { "@id": "https://dar2.cl/#organization" },
+  "mainEntityOfPage": "https://dar2.cl/blog/streaming-subasta-hibrida-juan-salinas/",
+  "inLanguage": "es-CL",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".article-header", ".article-section"]
+  }
+};
+---
+
+<Base
+  title="Streaming de Subastas Híbridas: Caso Juan Salinas Arte"
+  description="Descubre cómo DAR2 creó una plataforma de subastas online y streaming en vivo para 198 lotes de arte con Juan Salinas Lyon en Santiago."
+  breadcrumbs={breadcrumbs}
+  preloadImage="/images/blog/streaming-subasta-hibrida-juan-salinas.webp"
+  ogImage="/images/blog/streaming-subasta-hibrida-juan-salinas.png"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <article class="article-wrap">
+
+    <header class="article-header">
+      <p class="article-eyebrow">Blog · Streaming</p>
+      <h1 class="article-h1">
+        Streaming de Subastas Híbridas:
+        <em class="hl">Caso Juan Salinas Arte.</em>
+      </h1>
+      <p class="article-lead">
+        Para el remate de 198 obras de arte del martillero Juan Salinas Lyon, DAR2 diseñó la plataforma de pujas online de jsalinasarte.cl y un streaming de ultra baja latencia que puso a los compradores remotos —desde Santiago hasta Miami— en igualdad de condiciones con el público presente en la sala.
+      </p>
+      <p class="article-meta text-sm text-[#666] mt-4">
+        Por el <a href="/nosotros/" class="font-semibold text-[#1a1a1a] underline underline-offset-2 hover:text-accent">Equipo DAR2</a> · <time datetime="2026-11-30">30 de noviembre de 2026</time>
+      </p>
+    </header>
+
+    <div class="article-hero-image">
+      <Picture
+        src="/images/blog/streaming-subasta-hibrida-juan-salinas.png"
+        alt="Transmisión en vivo de la subasta híbrida: lote 85, obra de Roberto Matta, y el martillero Juan Salinas Lyon — DAR2"
+        class="w-full h-full object-cover"
+        width="1200"
+        height="627"
+        loading="eager"
+        fetchpriority="high"
+        decoding="sync"
+      />
+    </div>
+
+    <TTSPlayer />
+
+    <nav class="article-toc" aria-label="Tabla de contenido">
+      <p class="toc-title">En este caso:</p>
+      <ol>
+        <li><a href="#el-desafio">El desafío: 198 lotes de arte y dos audiencias simultáneas</a></li>
+        <li><a href="#plataforma">Un hito en Chile: plataforma y sala en igualdad de condiciones</a></li>
+        <li><a href="#broadcast">Ingeniería broadcast detrás de la transmisión</a></li>
+        <li><a href="#pantalla">Qué veía el comprador en pantalla</a></li>
+        <li><a href="#resultados">Resultados: de Santiago a Miami en tiempo real</a></li>
+      </ol>
+    </nav>
+
+    <section class="article-section" id="el-desafio">
+      <h2>El desafío: 198 lotes de arte y dos audiencias simultáneas</h2>
+      <p>
+        El streaming de subastas híbridas integra una transmisión audiovisual de ultra baja latencia con una plataforma de pujas en tiempo real. Esto permite que compradores presenciales en Santiago y postores internacionales compitan en igualdad de condiciones, ampliando el alcance comercial y el valor final de cada lote.
+      </p>
+      <p>
+        En una subasta de alto nivel, un segundo de retraso equivale a perder una venta. Cuando el reconocido martillero <strong>Juan Salinas Lyon</strong> nos planteó digitalizar su remate de 198 obras de arte, el objetivo era claro: eliminar la brecha entre la sala física y el comprador remoto.
+      </p>
+      <p>
+        Las transmisiones convencionales en redes sociales tienen un desfase de entre 10 y 30 segundos. Para un evento transaccional en vivo, ese retraso hace inviable competir con el público presencial.
+      </p>
+      <p>
+        Necesitábamos construir una solución integral que combinara desarrollo web a medida con <a href="/servicios/streaming/" class="article-inline-link"><strong>televisión corporativa en tiempo real</strong></a>.
+      </p>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-subasta-hibrida-juan-salinas-obra.png"
+          alt="Bodegón en exhibición dentro de la colección Juan Salinas Lyon, catalogado para la subasta"
+          class="w-full h-auto"
+          width="1200"
+          height="672"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">Cada obra de la colección se exhibió y catalogó con iluminación controlada antes del remate.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section" id="plataforma">
+      <h2>Un hito histórico en Chile: plataforma y sala en igualdad de condiciones</h2>
+      <p>
+        El resultado fue la arquitectura de <a href="https://jsalinasarte.cl/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>jsalinasarte.cl</strong></a>, un entorno digital diseñado específicamente para subastas en línea. Este proyecto marcó un hito en Chile al garantizar exactamente las mismas condiciones de participación para el público en sala y los usuarios conectados a distancia.
+      </p>
+      <p>El flujo operativo permitió mantener un ritmo ágil durante los 198 lotes gracias a tres pilares:</p>
+
+      <ol class="article-list">
+        <li><strong>Registro y validación en línea:</strong> control total de los postores habilitados antes y durante el evento.</li>
+        <li><strong>Sincronización instantánea:</strong> cada oferta realizada en la web aparecía de inmediato en la consola del martillero y en la pantalla de la sala.</li>
+        <li><strong>Interfaz limpia:</strong> los compradores podían ver el video, el historial de ofertas y el botón de puja sin cambiar de pestaña.</li>
+      </ol>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-subasta-hibrida-juan-salinas-plataforma.png"
+          alt="Página de inicio de jsalinasarte.cl, la plataforma de subastas en línea de J. Salinas Arte"
+          class="w-full h-auto"
+          width="1200"
+          height="584"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">jsalinasarte.cl: la casa de subastas en línea, con catálogo, registro y acceso a la sala en vivo.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section" id="broadcast">
+      <h2>Ingeniería broadcast detrás de la transmisión</h2>
+      <p>
+        Para sostener varias horas de remate sin caídas ni congelamientos de imagen, desplegamos una infraestructura técnica con <strong>estándar broadcast</strong> (calidad televisiva profesional).
+      </p>
+
+      <h3>Control de cámaras y realización en vivo</h3>
+      <ul class="article-list">
+        <li><strong>Cámaras PTZ:</strong> utilizamos <a href="/servicios/circuito-cerrado/" class="article-inline-link"><strong>cámaras robóticas controladas a distancia</strong></a> (Pan-Tilt-Zoom) para cubrir distintos ángulos de la sala sin obstruir la vista de los asistentes presenciales.</li>
+        <li><strong>Switcher de video:</strong> operamos una mesa de dirección en vivo para alternar de forma fluida entre el martillero, los detalles de cada cuadro y la reacción del público.</li>
+      </ul>
+
+      <h3>Datos en pantalla y estabilidad de red</h3>
+      <ul class="article-list">
+        <li><strong>Protocolo NDI:</strong> esta tecnología nos permitió enviar video y gráficas por red local con latencia mínima. Así, integramos las pujas en tiempo real directamente sobre la señal de video.</li>
+        <li><strong>Bitrate adaptativo:</strong> configuramos la tasa de transferencia de datos para que la transmisión se ajustara automáticamente a la velocidad de internet de cada espectador, priorizando siempre la fluidez y la sincronía del audio.</li>
+      </ul>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-subasta-hibrida-juan-salinas-broadcast.png"
+          alt="Datos del lote sobre la señal de la subasta: tapicería de Aubusson, lote 176, postura mínima $4.500.000"
+          class="w-full h-auto"
+          width="1200"
+          height="692"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">Los datos de cada lote —título, técnica, medidas y postura mínima— se superponían sobre la señal de video.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section" id="pantalla">
+      <h2>Qué veía el comprador en pantalla</h2>
+      <p>
+        El diseño visual de la transmisión se pensó para generar confianza y dinamismo. Sin importar desde qué ciudad se conectara el postor, su pantalla mostraba simultáneamente:
+      </p>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-subasta-hibrida-juan-salinas-pantalla.png"
+          alt="Lo que veía el comprador: óleo de Eliseo Meifrén (lote 160), datos de la obra y el martillero en pantalla"
+          class="w-full h-auto"
+          width="1200"
+          height="623"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">Vista del comprador: la obra, sus datos y el martillero en una sola pantalla, sin cambiar de pestaña.</figcaption>
+      </figure>
+
+      <ul class="article-list">
+        <li><strong>Al martillero en primer plano:</strong> manteniendo el contacto visual y la cadencia clásica del remate.</li>
+        <li><strong>La obra en subasta:</strong> con iluminación calibrada para respetar la fidelidad de los colores y texturas de cada pieza.</li>
+        <li><strong>Las pujas en tiempo real:</strong> indicadores claros del monto actual y el origen de la oferta, ya fuese desde la sala en Santiago o desde la plataforma web.</li>
+      </ul>
+    </section>
+
+    <section class="article-section" id="resultados">
+      <h2>Resultados: De Santiago a Miami en tiempo real</h2>
+      <p>
+        La integración entre desarrollo web y producción audiovisual transformó una subasta tradicional en un evento de alcance global. La dinámica fluida mantuvo la tensión comercial durante los 198 lotes, logrando adjudicaciones directas a compradores internacionales, incluyendo ofertas ganadoras desde Miami.
+      </p>
+      <p>
+        Para directores comerciales y productores de eventos en Chile, este caso demuestra que el streaming corporativo dejó de ser un canal pasivo. Bien ejecutado, es una herramienta directa de conversión y expansión de mercado. Como explicamos en nuestra <a href="/blog/streaming-corporativo-santiago-guia-completa/" class="article-inline-link">guía completa de streaming corporativo en Santiago</a>, la diferencia está en la infraestructura y la sincronía.
+      </p>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-subasta-hibrida-juan-salinas-resultados.png"
+          alt="Cierre de la subasta de noviembre de 2026 de J. Salinas Arte, con la colección y el sello de la casa"
+          class="w-full h-auto"
+          width="1200"
+          height="673"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">El remate cerró con adjudicaciones a postores internacionales, incluidos compradores desde Miami.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section article-cta-final">
+      <p class="article-cta-eyebrow">DAR2 · Cotización en 48h</p>
+      <h2>¿Necesitas una transmisión híbrida de alta exigencia?</h2>
+      <p>
+        Si tu empresa necesita desarrollar una transmisión híbrida de alta exigencia o integrar plataformas interactivas en vivo, en DAR2 combinamos desarrollo, ingeniería de red y realización broadcast para que cada segundo cuente.
+      </p>
+      <div class="article-cta">
+        <a href="/contacto/" class="article-cta-btn">
+          Conversemos sobre tu próximo proyecto →
+        </a>
+        <a href="/servicios/streaming/" class="article-cta-link">
+          Ver servicio de Streaming →
+        </a>
+      </div>
+    </section>
+
+  </article>
+  <BlogRelacionados />
+
+</Base>
+
+<style>
+  .article-wrap { max-width: 880px; margin: 0 auto; padding: 64px 24px 96px; }
+  .article-header { margin-bottom: 32px; }
+  .article-hero-image { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: #eaeaea; margin-bottom: 48px; }
+  .article-hero-image :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .article-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin-bottom: 24px; }
+  .article-h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 900; line-height: 1.05; letter-spacing: -1.5px; margin: 0 0 24px; }
+  .article-lead { font-size: 20px; line-height: 1.5; color: #333; margin: 0 0 16px; }
+
+  .article-toc { border: 1px solid #e5e5e5; padding: 24px; margin: 48px 0; border-radius: 8px; background: #fafafa; }
+  .toc-title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin: 0 0 16px; }
+  .article-toc ol { margin: 0; padding-left: 24px; }
+  .article-toc li { margin-bottom: 6px; font-size: 15px; }
+  .article-toc a { color: #1a1a1a; text-decoration: none; }
+  .article-toc a:hover { color: #E63E00; }
+  .article-section { margin-bottom: 56px; }
+  .article-section h2 { font-size: 32px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.1; margin: 0 0 24px; }
+  .article-section h3 { font-size: 22px; font-weight: 800; margin: 32px 0 12px; }
+  .article-section p { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; }
+  .article-section p strong { color: #1a1a1a; font-weight: 700; }
+  .article-list { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; padding-left: 24px; }
+  .article-list li { margin-bottom: 10px; }
+  .article-figure { margin: 0 0 32px; }
+  .article-figure :global(picture) { display: block; border-radius: 16px; overflow: hidden; background: #eaeaea; }
+  .article-figure :global(img) { display: block; width: 100%; height: auto; }
+  .article-figcaption { font-size: 13px; line-height: 1.5; color: #666; margin-top: 10px; text-align: center; }
+  .article-inline-link { color: #E63E00; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  .article-inline-link:hover { color: #FF4500; }
+  .article-cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 24px; }
+  .article-cta-btn { display: inline-flex; align-items: center; background: #1a1a1a; color: #fff; font-size: 15px; font-weight: 700; padding: 14px 24px; border-radius: 12px; text-decoration: none; transition: background 0.2s ease; }
+  .article-cta-btn:hover { background: #333; }
+  .article-cta-link { color: #666; font-size: 14px; font-weight: 600; text-decoration: none; transition: color 0.2s ease; }
+  .article-cta-link:hover { color: #1a1a1a; }
+  .article-cta-final {
+    background: #1a1a1a; border-radius: 20px; padding: 48px 40px; margin-top: 80px;
+    position: relative; overflow: hidden; color: #fff;
+  }
+  .article-cta-final::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #FF4500 0%, #E63E00 100%);
+  }
+  .article-cta-eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+    color: #FF4500; margin: 0 0 16px;
+  }
+  .article-cta-final h2 {
+    color: #fff; margin-top: 0; margin-bottom: 16px;
+    font-size: clamp(26px, 3.2vw, 36px); line-height: 1.15;
+  }
+  .article-cta-final p { color: #ccc; font-size: 17px; margin-bottom: 28px; max-width: 600px; }
+  .article-cta-final .article-cta-btn {
+    background: #FF4500; color: #fff; padding: 16px 28px; border-radius: 12px; font-size: 15px;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .article-cta-final .article-cta-btn:hover { background: #E63E00; transform: translateY(-2px); }
+  .article-cta-final .article-cta-link { color: #aaa; }
+  .article-cta-final .article-cta-link:hover { color: #fff; }
+</style>

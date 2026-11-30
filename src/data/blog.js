@@ -6,6 +6,15 @@
 // articulo (src/components/BlogRelacionados.astro).
 export const articulos = [
   {
+    slug: 'streaming-subasta-hibrida-juan-salinas',
+    title: 'Streaming de Subastas Híbridas: Caso Juan Salinas Arte',
+    excerpt: 'Descubre cómo DAR2 creó una plataforma de subastas online y streaming en vivo para 198 lotes de arte con Juan Salinas Lyon en Santiago.',
+    date: '2026-11-30',
+    readTime: '7 min',
+    category: 'Streaming',
+    image: '/images/blog/streaming-subasta-hibrida-juan-salinas.png',
+  },
+  {
     slug: 'streaming-xi-congreso-agroecologia-santiago',
     title: 'Streaming de Congresos en Santiago: Caso SOCLA Chile',
     excerpt: 'Cómo DAR2 transmitió a 2 cámaras por YouTube el XI Congreso Latinoamericano de Agroecología en la Casa Central de la Universidad de Chile, conectando a más de 1.000 asistentes con audiencias globales.',
