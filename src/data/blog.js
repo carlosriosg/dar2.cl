@@ -6,6 +6,15 @@
 // articulo (src/components/BlogRelacionados.astro).
 export const articulos = [
   {
+    slug: 'streaming-xi-congreso-agroecologia-santiago',
+    title: 'Streaming de Congresos en Santiago: Caso SOCLA Chile',
+    excerpt: 'Cómo DAR2 transmitió a 2 cámaras por YouTube el XI Congreso Latinoamericano de Agroecología en la Casa Central de la Universidad de Chile, conectando a más de 1.000 asistentes con audiencias globales.',
+    date: '2026-11-29',
+    readTime: '6 min',
+    category: 'Streaming',
+    image: '/images/blog/streaming-xi-congreso-agroecologia-santiago.jpg',
+  },
+  {
     slug: 'grabacion-3-camaras-ptz-achs',
     title: 'Grabación a 3 Cámaras PTZ en ACHS: Eventos Médicos',
     excerpt: 'Cómo DAR2 desplegó un setup broadcast de 3 cámaras robóticas (PTZ) para el conversatorio de salud de la Red Chilena de Pacientes Reumáticos en ACHS Las Condes.',
