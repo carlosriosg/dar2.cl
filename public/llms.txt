@@ -222,7 +222,7 @@ Cencosud, ENAP, MetLife, Consorcio, Engage, Cuprum, Coopeuch, Enel, Easy, Linde,
 
 ## Blog & guides (Spanish)
 
-- [Streaming de Subastas Híbridas: Caso Juan Salinas Arte](https://dar2.cl/blog/streaming-subasta-hibrida-juan-salinas/) — Plataforma de pujas online y streaming de ultra baja latencia para 198 lotes de arte con Juan Salinas Lyon en Santiago
+- [Streaming de Subastas Híbridas: Proyecto Juan Salinas Arte](https://dar2.cl/blog/streaming-subasta-hibrida-juan-salinas/) — Plataforma de pujas online y streaming de ultra baja latencia para 198 lotes de arte con Juan Salinas Lyon en Santiago
 - [Streaming de Congresos en Santiago: Caso SOCLA Chile](https://dar2.cl/blog/streaming-xi-congreso-agroecologia-santiago/) — Streaming a 2 cámaras por YouTube para el XI Congreso Latinoamericano de Agroecología en la Casa Central de la U. de Chile
 - [Grabación a 3 Cámaras PTZ en ACHS: Eventos Médicos](https://dar2.cl/blog/grabacion-3-camaras-ptz-achs/) — Setup broadcast de 3 cámaras robóticas (PTZ) para el conversatorio de salud en ACHS Las Condes
 - [Streaming Multicámara para Seminarios: Caso U. de Chile](https://dar2.cl/blog/streaming-multicamara-seminario-u-de-chile/) — Despliegue de 4 cámaras, audio e iluminación para el seminario del MGPP en el Salón de Honor de la Universidad de Chile
