@@ -7,7 +7,7 @@
 export const articulos = [
   {
     slug: 'streaming-subasta-hibrida-juan-salinas',
-    title: 'Streaming de Subastas Híbridas: Proyecto Juan Salinas Arte',
+    title: 'Streaming de Subastas Híbridas: Proyecto Juan Salinas Lyon',
     excerpt: 'Descubre cómo DAR2 creó una plataforma de subastas online y streaming en vivo para 198 lotes de arte con Juan Salinas Lyon en Santiago.',
     date: '2026-11-30',
     readTime: '7 min',
