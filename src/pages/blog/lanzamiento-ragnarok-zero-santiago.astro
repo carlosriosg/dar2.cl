@@ -1,0 +1,279 @@
+---
+import Base from '../../layouts/Base.astro';
+import BlogRelacionados from '../../components/BlogRelacionados.astro';
+import Picture from '../../components/Picture.astro';
+import TTSPlayer from '../../components/TTSPlayer.astro';
+
+const breadcrumbs = [
+  { name: 'Inicio', url: 'https://dar2.cl/' },
+  { name: 'Blog', url: 'https://dar2.cl/blog/' },
+  { name: 'Producción y Streaming: Ragnarok Zero Americas en Santiago', url: 'https://dar2.cl/blog/lanzamiento-ragnarok-zero-santiago/' },
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Producción y Streaming: Ragnarok Zero Americas en Santiago",
+  "description": "Caso de éxito DAR2: producción técnica y streaming multicámara en YouTube y Twitch para el lanzamiento de Ragnarok Zero Americas en Santiago.",
+  "image": "https://dar2.cl/images/blog/lanzamiento-ragnarok-zero-santiago.jpg",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": { "@id": "https://dar2.cl/#person" },
+  "publisher": { "@id": "https://dar2.cl/#organization" },
+  "mainEntityOfPage": "https://dar2.cl/blog/lanzamiento-ragnarok-zero-santiago/",
+  "inLanguage": "es-CL",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".article-header", ".article-section"]
+  }
+};
+---
+
+<Base
+  title="Producción y Streaming: Ragnarok Zero Americas en Santiago"
+  description="Caso de éxito DAR2: producción técnica y streaming multicámara en YouTube y Twitch para el lanzamiento de Ragnarok Zero Americas en Santiago."
+  breadcrumbs={breadcrumbs}
+  preloadImage="/images/blog/lanzamiento-ragnarok-zero-santiago.webp"
+  ogImage="/images/blog/lanzamiento-ragnarok-zero-santiago.jpg"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <article class="article-wrap">
+
+    <header class="article-header">
+      <p class="article-eyebrow">Blog · Streaming</p>
+      <h1 class="article-h1">
+        Producción y streaming:
+        <em class="hl">Ragnarok Zero Americas</em> en Santiago.
+      </h1>
+      <p class="article-lead">
+        Para ejecutar un lanzamiento internacional en Chile con estándares broadcast, necesitas un partner técnico local confiable. Así apoyamos a Carbon Produções e Eventos de Brasil en el estreno de Ragnarok Zero Americas en Santiago, integrando amplificación, pantalla, fotografía y streaming multicámara simultáneo.
+      </p>
+      <p class="article-meta text-sm text-[#666] mt-4">
+        Por el <a href="/nosotros/" class="font-semibold text-[#1a1a1a] underline underline-offset-2 hover:text-accent">Equipo DAR2</a> · <time datetime="2026-12-01">1 de diciembre de 2026</time>
+      </p>
+    </header>
+
+    <div class="article-hero-image">
+      <Picture
+        src="/images/blog/lanzamiento-ragnarok-zero-santiago.jpg"
+        alt="Directivos coreanos de Gravity Co. en el lanzamiento de Ragnarok Zero Americas en Level 152, Santiago"
+        class="w-full h-full object-cover"
+        width="1200"
+        height="675"
+        loading="eager"
+        fetchpriority="high"
+        decoding="sync"
+      />
+    </div>
+
+    <TTSPlayer />
+
+    <nav class="article-toc" aria-label="Tabla de contenido">
+      <p class="toc-title">En este caso:</p>
+      <ol>
+        <li><a href="#el-desafio">El desafío: lanzamiento remoto desde Brasil</a></li>
+        <li><a href="#voceros">Voceros internacionales</a></li>
+        <li><a href="#despliegue">Despliegue técnico en Level 152</a></li>
+        <li><a href="#claves">Claves del éxito</a></li>
+      </ol>
+    </nav>
+
+    <section class="article-section" id="el-desafio">
+      <h2>El desafío: un lanzamiento internacional ejecutado a distancia</h2>
+      <p>
+        Coordinar un evento corporativo o de entretenimiento desde el extranjero no admite improvisación. Cuando la productora brasileña <strong>Carbon Produções e Eventos</strong> nos contactó para liderar la ejecución técnica en terreno del lanzamiento de <a href="https://roz.mygnjoy.com/main" target="_blank" rel="noopener noreferrer" class="article-inline-link"><em>Ragnarok Zero Americas</em></a>, el objetivo fue claro: lograr una operación impecable en Santiago con planificación 100% remota.
+      </p>
+      <p>
+        El encuentro se realizó el <strong>30 de noviembre de 2026</strong> en <a href="https://www.instagram.com/level_152_gamerbar/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Level 152</strong></a>, un espacio ubicado en Santiago Centro que combina gastronomía y cultura gamer. El recinto recibió a cerca de 50 asistentes en un formato cercano que incluyó presentaciones en vivo, ronda de preguntas, cóctel y entrega de recuerdos de marca.
+      </p>
+    </section>
+
+    <section class="article-section" id="voceros">
+      <h2>Voceros internacionales que exigían precisión técnica</h2>
+      <p>
+        El lanzamiento reunió en Santiago a los máximos referentes regionales y globales detrás del título. Contar con directivos internacionales en escena elevó la exigencia de audio, imagen y continuidad en la transmisión:
+      </p>
+      <ul class="article-list">
+        <li><a href="https://gamingera.biz/gravity-competitivo-ragnarok-online-latam-stars-entrevista/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Rob Vitorino</strong></a>, Gerente de Marketing de GNJOY Americas.</li>
+        <li><strong>Mel Morato</strong>, Directora de Operaciones de GNJOY Americas.</li>
+        <li><a href="https://nomadered.com.br/gravity-anuncia-coletiva-ragnarok-zero-americas/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Caio Lima</strong></a>, Lead de Producción de ROZ Americas.</li>
+        <li><a href="https://ovicio.com.br/parte-da-formacao-de-carater-ragnarok-confirma-quartas-classes-para-2026-e-celebra-uniao-de-geracoes-na-ccxp25/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Kauê Santos</strong></a>, Lead de Producción de GNJOY Americas.</li>
+        <li><a href="https://levelupnews.com.br/2025/09/23/ragnarok-online-latam-anuncia-exposicao-retratos-de-midgard-no-centro-cultural-coreano-no-brasil/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Yongnam Kim</strong></a>, Director de Producción de Gravity Co.</li>
+        <li><a href="https://www.gravity.co.kr/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Kyudong Lee</strong></a>, Gerente de Unidad de Gravity Co.</li>
+      </ul>
+      <p>
+        Con un panel de este nivel y una comunidad exigente conectada desde distintos países, cada intervención debía escucharse nítida tanto en sala como en la señal online.
+      </p>
+
+      <div class="article-figure-pair">
+        <figure class="article-figure">
+          <Picture src="/images/blog/ragnarok-zero-santiago-a.jpg" alt="Equipo brasileño de GNJOY Americas y ROZ Americas en el lanzamiento de Ragnarok Zero Americas" width="1200" height="675" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">El equipo brasileño de GNJOY Americas y ROZ Americas en Level 152.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <Picture src="/images/blog/ragnarok-zero-santiago-b.jpg" alt="Equipo brasileño de GNJOY Americas y ROZ Americas durante el lanzamiento de Ragnarok Zero Americas" width="1200" height="675" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Directivos regionales de GNJOY Americas durante la jornada.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="article-section" id="despliegue">
+      <h2>Despliegue técnico de DAR2 en Level 152</h2>
+      <p>
+        Adaptar un restaurante temático para una producción con estándar <em>broadcast</em> (calidad televisiva) requiere equipamiento compacto, ordenado y de alta confiabilidad. Nuestro equipo resolvió la operación completa en cuatro frentes:
+      </p>
+
+      <h3>Streaming multicámara simultáneo en YouTube y Twitch</h3>
+      <p>
+        Implementamos una realización multicámara operada desde un <em>switcher</em> (mesa de dirección de video en vivo) para alternar planos de los expositores, el público y las gráficas del lanzamiento.
+      </p>
+      <p>
+        La señal se emitió en formato <em>simulcast</em> (transmisión paralela) hacia <strong>YouTube y Twitch</strong>, controlando el <em>bitrate</em> (tasa de envío de datos por segundo) para asegurar estabilidad, fluidez y audio sincronizado sin cortes.
+      </p>
+
+      <figure class="article-figure article-figure--portrait">
+        <Picture src="/images/blog/ragnarok-zero-santiago-f.jpg" alt="Cámara PTZ robótica en trípode para la realización multicámara del streaming del lanzamiento" width="486" height="863" loading="lazy" decoding="async" />
+        <figcaption class="article-figcaption">Cámara PTZ robótica en trípode, parte de la realización multicámara del streaming.</figcaption>
+      </figure>
+
+      <h3>Amplificación y pantalla en sala</h3>
+      <p>
+        Diseñamos un sistema de refuerzo sonoro ajustado a la acústica de <a href="https://www.instagram.com/level_152_gamerbar/" target="_blank" rel="noopener noreferrer" class="article-inline-link">Level 152</a>, logrando claridad total durante las charlas y la sesión abierta de preguntas con los 50 invitados.
+      </p>
+      <p>
+        En paralelo, instalamos la pantalla de apoyo visual para proyectar avances del videojuego y presentaciones corporativas con óptima visibilidad desde cualquier punto del local.
+      </p>
+
+      <figure class="article-figure">
+        <Picture src="/images/blog/ragnarok-zero-santiago-c.jpg" alt="Asistentes participando en la ronda de preguntas del lanzamiento de Ragnarok Zero Americas en Level 152" width="1200" height="675" loading="lazy" decoding="async" />
+        <figcaption class="article-figcaption">Ronda de preguntas con los asistentes en Level 152.</figcaption>
+      </figure>
+
+      <h3>Cobertura fotográfica del evento</h3>
+      <p>
+        Registramos los hitos clave de la jornada: intervenciones de los directivos de <a href="https://www.gravity.co.kr/" target="_blank" rel="noopener noreferrer" class="article-inline-link">Gravity Co.</a> y <a href="https://www.gnjoyamericas.com/" target="_blank" rel="noopener noreferrer" class="article-inline-link">GNJOY Americas</a>, interacción de la comunidad, ambiente del cóctel y entrega de recuerdos. Este material queda listo para prensa, redes sociales y reportes internos.
+      </p>
+
+      <div class="article-figure-pair">
+        <figure class="article-figure">
+          <Picture src="/images/blog/ragnarok-zero-santiago-d.jpg" alt="Equipamiento de producción audiovisual de DAR2 desplegado en Level 152" width="1141" height="642" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Equipamiento de producción audiovisual en Level 152.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <Picture src="/images/blog/ragnarok-zero-santiago-e.jpg" alt="Equipamiento de producción audiovisual de DAR2 durante el montaje en Level 152" width="1141" height="642" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Montaje técnico del despliegue audiovisual.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="article-section" id="claves">
+      <h2>Claves de una producción remota exitosa desde el extranjero</h2>
+      <p>
+        El resultado dejó a Carbon Produções e Eventos completamente conforme. Para agencias y gerentes de marketing que coordinan eventos en Chile a distancia, el flujo que garantizó el éxito incluyó:
+      </p>
+      <ol class="article-list">
+        <li><strong>Preproducción técnica detallada:</strong> definición anticipada de escaleta, requerimientos de red, planos de cámara y flujo de audio junto al equipo en Brasil.</li>
+        <li><strong>Adaptación inteligente al venue:</strong> montaje limpio que respetó la estética gamer y la circulación del cóctel en Level 152.</li>
+        <li><strong>Un solo proveedor integrado:</strong> centralizar sonido, pantalla, fotografía y streaming en DAR2 eliminó fricciones entre contratistas y redujo riesgos en vivo.</li>
+      </ol>
+    </section>
+
+    <section class="article-section article-cta-final">
+      <p class="article-cta-eyebrow">DAR2 · Cotización en 48h</p>
+      <h2>¿Lanzamiento o evento con estándar broadcast en Chile?</h2>
+      <p>
+        Si representas a una agencia internacional, productora o área de marketing y necesitas un aliado técnico en Santiago para ejecutar un evento presencial o transmisión en vivo sin contratiempos, conversemos.
+      </p>
+      <div class="article-cta">
+        <a href="/contacto/" class="article-cta-btn">
+          Cotizar producción y streaming →
+        </a>
+        <a href="/servicios/streaming/" class="article-cta-link">
+          Ver servicio de Streaming →
+        </a>
+      </div>
+    </section>
+
+  </article>
+  <BlogRelacionados />
+
+</Base>
+
+<style>
+  .article-wrap { max-width: 880px; margin: 0 auto; padding: 64px 24px 96px; }
+  .article-header { margin-bottom: 32px; }
+  .article-hero-image { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: #eaeaea; margin-bottom: 48px; }
+  .article-hero-image :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .article-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin-bottom: 24px; }
+  .article-h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 900; line-height: 1.05; letter-spacing: -1.5px; margin: 0 0 24px; }
+  .article-lead { font-size: 20px; line-height: 1.5; color: #333; margin: 0 0 16px; }
+
+  .article-toc { border: 1px solid #e5e5e5; padding: 24px; margin: 48px 0; border-radius: 8px; background: #fafafa; }
+  .toc-title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin: 0 0 16px; }
+  .article-toc ol { margin: 0; padding-left: 24px; }
+  .article-toc li { margin-bottom: 6px; font-size: 15px; }
+  .article-toc a { color: #1a1a1a; text-decoration: none; }
+  .article-toc a:hover { color: #E63E00; }
+  .article-section { margin-bottom: 56px; }
+  .article-section h2 { font-size: 32px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.1; margin: 0 0 24px; }
+  .article-section h3 { font-size: 22px; font-weight: 800; margin: 32px 0 12px; }
+  .article-section p { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; }
+  .article-section p strong { color: #1a1a1a; font-weight: 700; }
+  .article-list { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; padding-left: 24px; }
+  .article-list li { margin-bottom: 10px; }
+  .article-figure { margin: 0 0 32px; }
+  .article-figure :global(picture) { display: block; border-radius: 16px; overflow: hidden; background: #eaeaea; }
+  .article-figure :global(img) { display: block; width: 100%; height: auto; }
+  .article-figcaption { font-size: 13px; line-height: 1.5; color: #666; margin-top: 10px; text-align: center; }
+  .article-inline-link { color: #E63E00; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  .article-inline-link:hover { color: #FF4500; }
+
+  .article-figure-pair {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 24px 0 8px;
+  }
+  @media (max-width: 600px) {
+    .article-figure-pair { grid-template-columns: 1fr; }
+  }
+  .article-figure-pair .article-figure { margin: 0; }
+  .article-figure--portrait {
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .article-cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 24px; }
+  .article-cta-btn { display: inline-flex; align-items: center; background: #1a1a1a; color: #fff; font-size: 15px; font-weight: 700; padding: 14px 24px; border-radius: 12px; text-decoration: none; transition: background 0.2s ease; }
+  .article-cta-btn:hover { background: #333; }
+  .article-cta-link { color: #666; font-size: 14px; font-weight: 600; text-decoration: none; transition: color 0.2s ease; }
+  .article-cta-link:hover { color: #1a1a1a; }
+  .article-cta-final {
+    background: #1a1a1a; border-radius: 20px; padding: 48px 40px; margin-top: 80px;
+    position: relative; overflow: hidden; color: #fff;
+  }
+  .article-cta-final::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #FF4500 0%, #E63E00 100%);
+  }
+  .article-cta-eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+    color: #FF4500; margin: 0 0 16px;
+  }
+  .article-cta-final h2 {
+    color: #fff; margin-top: 0; margin-bottom: 16px;
+    font-size: clamp(26px, 3.2vw, 36px); line-height: 1.15;
+  }
+  .article-cta-final p { color: #ccc; font-size: 17px; margin-bottom: 28px; max-width: 600px; }
+  .article-cta-final .article-cta-btn {
+    background: #FF4500; color: #fff; padding: 16px 28px; border-radius: 12px; font-size: 15px;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .article-cta-final .article-cta-btn:hover { background: #E63E00; transform: translateY(-2px); }
+  .article-cta-final .article-cta-link { color: #aaa; }
+  .article-cta-final .article-cta-link:hover { color: #fff; }
+</style>

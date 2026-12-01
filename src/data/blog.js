@@ -6,6 +6,15 @@
 // articulo (src/components/BlogRelacionados.astro).
 export const articulos = [
   {
+    slug: 'lanzamiento-ragnarok-zero-santiago',
+    title: 'Producción y Streaming: Ragnarok Zero Americas en Santiago',
+    excerpt: 'Cómo DAR2 produjo el lanzamiento de Ragnarok Zero Americas en Santiago: streaming multicámara simultáneo en YouTube y Twitch, amplificación, pantalla y fotografía en Level 152 para Carbon Produções e Eventos.',
+    date: '2026-12-01',
+    readTime: '7 min',
+    category: 'Streaming',
+    image: '/images/blog/lanzamiento-ragnarok-zero-santiago.jpg',
+  },
+  {
     slug: 'streaming-subasta-hibrida-juan-salinas',
     title: 'Streaming de Subastas Híbridas: Proyecto Juan Salinas Lyon',
     excerpt: 'Descubre cómo DAR2 creó una plataforma de subastas online y streaming en vivo para 198 lotes de arte con Juan Salinas Lyon en Santiago.',
