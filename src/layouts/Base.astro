@@ -16,6 +16,14 @@ import sharp from 'sharp';
 import interLatinNormal from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import interLatinItalic from '@fontsource-variable/inter/files/inter-latin-wght-italic.woff2?url';
 
+// ── GA4 (Google Analytics 4) ─────────────────────────────
+// Medición de conversión. Vacío = desactivado: no se carga gtag.js ni se
+// emite ningún request. Para activarlo, pegar el Measurement ID (G-XXXXXXXXXX)
+// de la propiedad GA4 y redesplegar. Los eventos de conversión (clics en
+// "Cotizar"/WhatsApp/teléfono/email y envíos de formulario) se rastrean
+// automáticamente más abajo; no hace falta tocar cada botón.
+const GA4_MEASUREMENT_ID = 'G-PKZ08MCLHQ';
+
 const {
   title = 'Productora Audiovisual en Santiago — Streaming, Live Shopping | DAR2',
   description = 'Productora audiovisual en Chile especializada en streaming, live shopping, videos corporativos, estudio virtual y filtros AR. Más de 15 años trabajando con Cencosud, ENAP, Clínica Santa María, ABCDIN y más.',
@@ -371,6 +379,16 @@ const breadcrumbSchema = breadcrumbs ? {
     <!-- Ahrefs Analytics -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="v+NaeE8n34GQdP3vwH5h4w" async></script>
 
+    <!-- GA4 (solo si GA4_MEASUREMENT_ID está definido). El script de config va
+         is:inline para que se ejecute en el <head> y el dataLayer quede listo
+         antes de que gtag.js termine de cargar. -->
+    {GA4_MEASUREMENT_ID && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA4_MEASUREMENT_ID}`}></script>
+        <script is:inline set:html={`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${GA4_MEASUREMENT_ID}');`}></script>
+      </>
+    )}
+
     <slot name="head" />
   </head>
   <body>
@@ -443,6 +461,48 @@ const breadcrumbSchema = breadcrumbs ? {
         if (e.key === 'Escape' && !lb?.classList.contains('hidden')) closeLb();
       });
     </script>
+
+    {GA4_MEASUREMENT_ID && (
+      <script>
+        // Eventos de conversión GA4. Se registra un único listener global que
+        // detecta los puntos de contacto clave por su atributo href. Guard
+        // clause contra window.gtag: si gtag.js aún no cargó (o falló), el clic
+        // simplemente no se reporta. No interfiere con el comportamiento normal.
+        const ga4Track = () => (typeof window.gtag === 'function' ? window.gtag : null);
+
+        document.addEventListener('click', (e: MouseEvent) => {
+          const gtag = ga4Track();
+          if (!gtag) return;
+          const target = e.target as HTMLElement | null;
+          const link = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+          if (!link) return;
+          const href = link.getAttribute('href') || '';
+          let eventName = '';
+          let label = '';
+          if (href.startsWith('https://wa.me') || link.classList.contains('whatsapp-float') || link.classList.contains('whatsapp-link')) {
+            eventName = 'whatsapp_click';
+          } else if (href.startsWith('mailto:')) {
+            eventName = 'email_click';
+          } else if (href.startsWith('tel:')) {
+            eventName = 'phone_click';
+          } else if (href.indexOf('/contacto') !== -1) {
+            eventName = 'cotizar_click';
+            label = 'boton contacto';
+          }
+          if (!eventName) return;
+          gtag('event', eventName, { event_category: 'conversion', event_label: label || href });
+        });
+
+        // Envíos de formulario (capture para verlos antes del preventDefault
+        // de los handlers de Web3Forms de cada página).
+        document.addEventListener('submit', () => {
+          const gtag = ga4Track();
+          if (!gtag) return;
+          gtag('event', 'form_submit', { event_category: 'conversion' });
+        }, { capture: true });
+      </script>
+    )}
+
     <ScrollToTop />
 
     <!-- ── WhatsApp Floating Button ──────────────────────── -->

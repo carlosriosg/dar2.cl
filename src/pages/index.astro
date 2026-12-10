@@ -216,6 +216,31 @@ const clienteUrls: Record<string, string> = {
             Ver portafolio
           </a>
         </div>
+
+        <!-- Prueba social junto al CTA principal (arriba del pliegue).
+             Misma fuente que el bloque de testimonios: rating de Google,
+             enlazado al perfil de negocio. Ayuda a que el cliente decida
+             sin bajar la página. -->
+        <div class="hero-social-proof flex items-center flex-wrap gap-x-3 gap-y-2 mt-6">
+          <div class="flex items-center gap-0.5" aria-hidden="true">
+            {[1,2,3,4,5].map(i => (
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#FBBC04">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            ))}
+          </div>
+          <p class="text-sm text-[#666]">
+            <strong class="font-bold text-[#1a1a1a]">5.0</strong> en Google ·
+            <a
+              href="https://www.google.com/maps?cid=6666778595618035561"
+              target="_blank"
+              rel="noopener"
+              class="font-semibold text-[#666] hover:text-primary transition-colors underline underline-offset-2"
+            >
+              12 reseñas
+            </a>
+          </p>
+        </div>
       </div>
 
       <!-- Gallery column: 2×2 grid, randomized per visit via client script -->
