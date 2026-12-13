@@ -6,6 +6,15 @@
 // articulo (src/components/BlogRelacionados.astro).
 export const articulos = [
   {
+    slug: 'streaming-liga-chilena-robotica',
+    title: 'Streaming a 3 cámaras en la Liga Chilena de Robótica',
+    excerpt: 'Cómo DAR2 desplegó una producción broadcast a 3 cámaras y señal en pantalla LED (IMAG) para la final de la Liga Chilena de Robótica, cubriendo en vivo a más de 25 colegios de todo Chile.',
+    date: '2026-12-13',
+    readTime: '6 min',
+    category: 'Streaming',
+    image: '/images/blog/streaming-liga-chilena-robotica.jpg',
+  },
+  {
     slug: 'lanzamiento-ragnarok-zero-santiago',
     title: 'Producción y Streaming: Ragnarok Zero Americas en Santiago',
     excerpt: 'Cómo DAR2 produjo el lanzamiento de Ragnarok Zero Americas en Santiago: streaming multicámara simultáneo en YouTube y Twitch, amplificación, pantalla y fotografía en Level 152 para Carbon Produções e Eventos.',

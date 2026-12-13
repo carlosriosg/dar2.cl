@@ -1,0 +1,286 @@
+---
+import Base from '../../layouts/Base.astro';
+import BlogRelacionados from '../../components/BlogRelacionados.astro';
+import Picture from '../../components/Picture.astro';
+import TTSPlayer from '../../components/TTSPlayer.astro';
+
+const breadcrumbs = [
+  { name: 'Inicio', url: 'https://dar2.cl/' },
+  { name: 'Blog', url: 'https://dar2.cl/blog/' },
+  { name: 'Streaming a 3 cámaras en la Liga Chilena de Robótica', url: 'https://dar2.cl/blog/streaming-liga-chilena-robotica/' },
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Streaming a 3 cámaras en la Liga Chilena de Robótica",
+  "description": "Cómo DAR2 ejecutó el streaming a 3 cámaras y la señal en pantalla LED (IMAG) para la final de la Liga Chilena de Robótica, cubriendo en vivo a más de 25 colegios de todo Chile.",
+  "image": "https://dar2.cl/images/blog/streaming-liga-chilena-robotica.jpg",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "author": { "@id": "https://dar2.cl/#person" },
+  "publisher": { "@id": "https://dar2.cl/#organization" },
+  "mainEntityOfPage": "https://dar2.cl/blog/streaming-liga-chilena-robotica/",
+  "inLanguage": "es-CL",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".article-header", ".article-section"]
+  }
+};
+---
+
+<Base
+  title="Streaming a 3 cámaras en la Liga Chilena de Robótica"
+  description="Cómo DAR2 ejecutó el streaming a 3 cámaras y la señal en pantalla LED (IMAG) para la final de la Liga Chilena de Robótica, cubriendo en vivo a más de 25 colegios de todo Chile."
+  breadcrumbs={breadcrumbs}
+  preloadImage="/images/blog/streaming-liga-chilena-robotica.webp"
+  ogImage="/images/blog/streaming-liga-chilena-robotica.jpg"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  </Fragment>
+
+  <article class="article-wrap">
+
+    <header class="article-header">
+      <p class="article-eyebrow">Blog · Streaming</p>
+      <h1 class="article-h1">
+        Streaming a 3 cámaras en la
+        <em class="hl">Liga Chilena de Robótica.</em>
+      </h1>
+      <p class="article-lead">
+        El streaming multicámara combinado con proyección en pantalla LED (IMAG) permite transmitir eventos dinámicos en tiempo real sin perder detalles clave. En la final de la Liga Chilena de Robótica, DAR2 desplegó una producción a 3 cámaras para cubrir la competencia online y en vivo para todo el recinto.
+      </p>
+      <p class="article-meta text-sm text-[#666] mt-4">
+        Por el <a href="/nosotros/" class="font-semibold text-[#1a1a1a] underline underline-offset-2 hover:text-accent">Equipo DAR2</a> · <time datetime="2026-12-13">13 de diciembre de 2026</time>
+      </p>
+    </header>
+
+    <div class="article-hero-image">
+      <Picture
+        src="/images/blog/streaming-liga-chilena-robotica.jpg"
+        alt="Robots de seguimiento de línea compitiendo en la pista durante la final de la Liga Chilena de Robótica"
+        class="w-full h-full object-cover"
+        width="1200"
+        height="676"
+        loading="eager"
+        fetchpriority="high"
+        decoding="sync"
+      />
+    </div>
+
+    <TTSPlayer />
+
+    <nav class="article-toc" aria-label="Tabla de contenido">
+      <p class="toc-title">En este caso:</p>
+      <ol>
+        <li><a href="#el-desafio">El desafío: visibilidad a alta velocidad</a></li>
+        <li><a href="#despliegue">Despliegue audiovisual: 3 cámaras y señal en vivo</a></li>
+        <li><a href="#corporativo">¿Qué aporta este formato a los eventos corporativos?</a></li>
+      </ol>
+    </nav>
+
+    <section class="article-section" id="el-desafio">
+      <h2>El desafío técnico: capturar precisión a alta velocidad</h2>
+      <p>
+        La final de la <strong>Liga Chilena de Robótica</strong> reunió a más de 25 colegios de distintas regiones de Chile. Los equipos compitieron en pruebas de <strong>seguimiento de línea</strong> para definir a los representantes nacionales en México y Colombia.
+      </p>
+      <p>
+        En competencias tecnológicas, el mayor reto para un productor de eventos es la <strong>visibilidad</strong>. Los robots son pequeños, se mueven rápido y dependen de calibraciones milimétricas de luz. Si el público presencial o la audiencia conectada desde regiones no ve el recorrido exacto sobre la pista, el evento pierde impacto.
+      </p>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-liga-chilena-robotica-pista-robot.jpg"
+          alt="Robot siguiendo la línea negra sobre la pista durante la final de la Liga Chilena de Robótica"
+          class="w-full h-auto"
+          width="1200"
+          height="676"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">El seguimiento de línea exige planos detalle: un robot puede salirse de pista en fracciones de segundo.</figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-liga-chilena-robotica-pista-laptop.jpg"
+          alt="Estudiante calibrando un robot con laptop junto a la pista de la Liga Chilena de Robótica"
+          class="w-full h-auto"
+          width="1200"
+          height="676"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">Cada robot depende de calibraciones milimétricas de luz antes de competir.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section" id="despliegue">
+      <h2>Despliegue audiovisual de DAR2: 3 cámaras y señal en vivo</h2>
+      <p>
+        Para resolver la cobertura tanto digital como presencial, implementamos un flujo de trabajo <em>broadcast</em> (estándar de televisión) diseñado para cero interrupciones.
+      </p>
+
+      <h3>1. Producción multicámara con switcher en vivo</h3>
+      <p>
+        Utilizamos un <em>switcher</em> de video (mesa de dirección) para alternar en tiempo real entre tres ángulos estratégicos:
+      </p>
+      <ul class="article-list">
+        <li><strong>Cámara 1 (plano general):</strong> contextualiza la pista completa, el montaje y la escala del torneo.</li>
+        <li><strong>Cámara 2 (plano detalle en pista):</strong> sigue de cerca el desempeño del robot, permitiendo ver si logra superar la calibración de luz y mantener la línea negra.</li>
+        <li><strong>Cámara 3 (reacciones y entorno):</strong> captura la emoción de los estudiantes, profesores y el ambiente en las gradas.</li>
+      </ul>
+
+      <div class="article-figure-pair">
+        <figure class="article-figure">
+          <Picture src="/images/blog/streaming-liga-chilena-robotica-camara-ptz.jpg" alt="Cámara PTZ robótica del setup multicámara de DAR2 en la Liga Chilena de Robótica" width="1200" height="676" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Cámara PTZ robótica, parte de la realización multicámara del evento.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <Picture src="/images/blog/streaming-liga-chilena-robotica-setup-vmix.jpg" alt="Dirección en vivo con switcher vMix para el streaming a 3 cámaras de la Liga Chilena de Robótica" width="1200" height="676" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Dirección en vivo con switcher para alternar entre cámaras y señal de programa.</figcaption>
+        </figure>
+      </div>
+
+      <h3>2. Transmisión simultánea a pantalla LED (IMAG)</h3>
+      <p>
+        Para la gran final, no bastaba con emitir la señal hacia internet. Integramos un sistema IMAG (<em>Image Magnification</em>) que envió nuestra mezcla de cámaras directamente a la pantalla LED principal del evento, igual que en un <a href="/servicios/circuito-cerrado/" class="article-inline-link">multicámara para eventos</a> de gran formato.
+      </p>
+      <p>
+        Este proceso requiere una gestión estricta de latencia. Aseguramos una señal directa por cableado profesional para que la proyección en pantalla ocurriera en tiempo real, evitando desfases molestos para el público en sala.
+      </p>
+
+      <h3>3. Estabilidad de transmisión para audiencias remotas</h3>
+      <p>
+        Al ser una competencia con colegios de todo Chile, la audiencia online era masiva. Configuramos una codificación con <em>bitrate</em> (tasa de transferencia de datos) optimizado para garantizar imagen fluida en alta definición, manteniendo la conexión estable de principio a fin.
+      </p>
+
+      <div class="article-figure-pair">
+        <figure class="article-figure">
+          <Picture src="/images/blog/streaming-liga-chilena-robotica-pista-team.jpg" alt="Estudiantes y equipos alrededor de la pista durante la final de la Liga Chilena de Robótica" width="1200" height="676" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Estudiantes y equipos siguiendo la competencia en vivo alrededor de la pista.</figcaption>
+        </figure>
+        <figure class="article-figure">
+          <Picture src="/images/blog/streaming-liga-chilena-robotica-teams-programando.jpg" alt="Equipos programando y calibrando sus robots antes de competir en la Liga Chilena de Robótica" width="1200" height="676" loading="lazy" decoding="async" sizes="(max-width: 600px) 100vw, 416px" />
+          <figcaption class="article-figcaption">Equipos programando y ajustando sus robots antes de cada ronda.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="article-figure">
+        <Picture
+          src="/images/blog/streaming-liga-chilena-robotica-equipo-dar2.jpg"
+          alt="Equipo DAR2 durante el despliegue audiovisual en la final de la Liga Chilena de Robótica"
+          class="w-full h-auto"
+          width="1200"
+          height="676"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="article-figcaption">El equipo DAR2 en terreno, operando la dirección en vivo y la señal a pantalla.</figcaption>
+      </figure>
+    </section>
+
+    <section class="article-section" id="corporativo">
+      <h2>¿Qué aporta este formato a los eventos corporativos?</h2>
+      <p>
+        La arquitectura técnica que aplicamos en la Liga de Robótica es exactamente la misma que demandan las empresas en Santiago y regiones para sus hitos anuales. Integrar <a href="/servicios/streaming/" class="article-inline-link">streaming multicámara</a> y circuito cerrado entrega beneficios concretos:
+      </p>
+      <ol class="article-list">
+        <li><strong>Alcance nacional sin aumentar costos logísticos:</strong> permite que colaboradores, clientes o comunidades de distintas ciudades participen en vivo.</li>
+        <li><strong>Visibilidad total en recintos amplios:</strong> la señal en pantalla LED elimina los puntos ciegos en seminarios, lanzamientos de productos o premiaciones.</li>
+        <li><strong>Material audiovisual listo para marketing:</strong> además de la transmisión, el evento queda registrado con calidad profesional para futuras campañas o resúmenes ejecutivos.</li>
+      </ol>
+    </section>
+
+    <section class="article-section article-cta-final">
+      <p class="article-cta-eyebrow">DAR2 · Cotización en 48h</p>
+      <h2>Eleva el estándar técnico de tu próximo evento</h2>
+      <p>
+        Ya sea un torneo masivo, un lanzamiento corporativo o una cumbre ejecutiva, la tecnología audiovisual debe funcionar sin fricciones para que el contenido brille. Si estás planificando un evento en Santiago o en cualquier región de Chile y necesitas una transmisión a múltiples cámaras con integración a pantallas LED, conversemos.
+      </p>
+      <div class="article-cta">
+        <a href="/contacto/" class="article-cta-btn">
+          Cotizar streaming multicámara →
+        </a>
+        <a href="/servicios/streaming/" class="article-cta-link">
+          Ver servicio de Streaming →
+        </a>
+      </div>
+    </section>
+
+  </article>
+  <BlogRelacionados />
+
+</Base>
+
+<style>
+  .article-wrap { max-width: 880px; margin: 0 auto; padding: 64px 24px 96px; }
+  .article-header { margin-bottom: 32px; }
+  .article-hero-image { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: #eaeaea; margin-bottom: 48px; }
+  .article-hero-image :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .article-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin-bottom: 24px; }
+  .article-h1 { font-size: clamp(36px, 4.5vw, 56px); font-weight: 900; line-height: 1.05; letter-spacing: -1.5px; margin: 0 0 24px; }
+  .article-lead { font-size: 20px; line-height: 1.5; color: #333; margin: 0 0 16px; }
+
+  .article-toc { border: 1px solid #e5e5e5; padding: 24px; margin: 48px 0; border-radius: 8px; background: #fafafa; }
+  .toc-title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #666; margin: 0 0 16px; }
+  .article-toc ol { margin: 0; padding-left: 24px; }
+  .article-toc li { margin-bottom: 6px; font-size: 15px; }
+  .article-toc a { color: #1a1a1a; text-decoration: none; }
+  .article-toc a:hover { color: #E63E00; }
+  .article-section { margin-bottom: 56px; }
+  .article-section h2 { font-size: 32px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.1; margin: 0 0 24px; }
+  .article-section h3 { font-size: 22px; font-weight: 800; margin: 32px 0 12px; }
+  .article-section p { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; }
+  .article-section p strong { color: #1a1a1a; font-weight: 700; }
+  .article-list { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 18px; padding-left: 24px; }
+  .article-list li { margin-bottom: 10px; }
+  .article-figure { margin: 0 0 32px; }
+  .article-figure :global(picture) { display: block; border-radius: 16px; overflow: hidden; background: #eaeaea; }
+  .article-figure :global(img) { display: block; width: 100%; height: auto; }
+  .article-figcaption { font-size: 13px; line-height: 1.5; color: #666; margin-top: 10px; text-align: center; }
+  .article-inline-link { color: #E63E00; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+  .article-inline-link:hover { color: #FF4500; }
+
+  .article-figure-pair {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 24px 0 8px;
+  }
+  @media (max-width: 600px) {
+    .article-figure-pair { grid-template-columns: 1fr; }
+  }
+  .article-figure-pair .article-figure { margin: 0; }
+
+  .article-cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 24px; }
+  .article-cta-btn { display: inline-flex; align-items: center; background: #1a1a1a; color: #fff; font-size: 15px; font-weight: 700; padding: 14px 24px; border-radius: 12px; text-decoration: none; transition: background 0.2s ease; }
+  .article-cta-btn:hover { background: #333; }
+  .article-cta-link { color: #666; font-size: 14px; font-weight: 600; text-decoration: none; transition: color 0.2s ease; }
+  .article-cta-link:hover { color: #1a1a1a; }
+  .article-cta-final {
+    background: #1a1a1a; border-radius: 20px; padding: 48px 40px; margin-top: 80px;
+    position: relative; overflow: hidden; color: #fff;
+  }
+  .article-cta-final::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #FF4500 0%, #E63E00 100%);
+  }
+  .article-cta-eyebrow {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+    color: #FF4500; margin: 0 0 16px;
+  }
+  .article-cta-final h2 {
+    color: #fff; margin-top: 0; margin-bottom: 16px;
+    font-size: clamp(26px, 3.2vw, 36px); line-height: 1.15;
+  }
+  .article-cta-final p { color: #ccc; font-size: 17px; margin-bottom: 28px; max-width: 600px; }
+  .article-cta-final .article-cta-btn {
+    background: #FF4500; color: #fff; padding: 16px 28px; border-radius: 12px; font-size: 15px;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .article-cta-final .article-cta-btn:hover { background: #E63E00; transform: translateY(-2px); }
+  .article-cta-final .article-cta-link { color: #aaa; }
+  .article-cta-final .article-cta-link:hover { color: #fff; }
+</style>
