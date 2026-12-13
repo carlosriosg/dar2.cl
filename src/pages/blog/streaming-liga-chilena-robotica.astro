@@ -16,8 +16,8 @@ const articleSchema = {
   "headline": "Streaming a 3 cámaras en la Liga Chilena de Robótica",
   "description": "Cómo DAR2 ejecutó el streaming a 3 cámaras y la señal en pantalla LED (IMAG) para la final de la Liga Chilena de Robótica, cubriendo en vivo a más de 25 colegios de todo Chile.",
   "image": "https://dar2.cl/images/blog/streaming-liga-chilena-robotica.jpg",
-  "datePublished": "2026-12-13",
-  "dateModified": "2026-12-13",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
   "author": { "@id": "https://dar2.cl/#person" },
   "publisher": { "@id": "https://dar2.cl/#organization" },
   "mainEntityOfPage": "https://dar2.cl/blog/streaming-liga-chilena-robotica/",
@@ -52,7 +52,7 @@ const articleSchema = {
         El streaming multicámara combinado con proyección en pantalla LED (IMAG) permite transmitir eventos dinámicos en tiempo real sin perder detalles clave. En la final de la Liga Chilena de Robótica, DAR2 desplegó una producción a 3 cámaras para cubrir la competencia online y en vivo para todo el recinto.
       </p>
       <p class="article-meta text-sm text-[#666] mt-4">
-        Por el <a href="/nosotros/" class="font-semibold text-[#1a1a1a] underline underline-offset-2 hover:text-accent">Equipo DAR2</a> · <time datetime="2026-12-13">13 de diciembre de 2026</time>
+        Por el <a href="/nosotros/" class="font-semibold text-[#1a1a1a] underline underline-offset-2 hover:text-accent">Equipo DAR2</a> · <time datetime="2026-12-12">12 de diciembre de 2026</time>
       </p>
     </header>
 
@@ -83,7 +83,7 @@ const articleSchema = {
     <section class="article-section" id="el-desafio">
       <h2>El desafío técnico: capturar precisión a alta velocidad</h2>
       <p>
-        La final de la <strong>Liga Chilena de Robótica</strong> reunió a más de 25 colegios de distintas regiones de Chile. Los equipos compitieron en pruebas de <strong>seguimiento de línea</strong> para definir a los representantes nacionales en México y Colombia.
+        La final de la <strong>Liga Chilena de Robótica</strong> se realizó el <strong>12 de diciembre de 2026</strong> y reunió a más de 25 colegios de distintas regiones de Chile. Los equipos compitieron en pruebas de <strong>seguimiento de línea</strong> para definir a los representantes nacionales en México y Colombia.
       </p>
       <p>
         En competencias tecnológicas, el mayor reto para un productor de eventos es la <strong>visibilidad</strong>. Los robots son pequeños, se mueven rápido y dependen de calibraciones milimétricas de luz. Si el público presencial o la audiencia conectada desde regiones no ve el recorrido exacto sobre la pista, el evento pierde impacto.
@@ -155,6 +155,9 @@ const articleSchema = {
       <p>
         Al ser una competencia con colegios de todo Chile, la audiencia online era masiva. Configuramos una codificación con <em>bitrate</em> (tasa de transferencia de datos) optimizado para garantizar imagen fluida en alta definición, manteniendo la conexión estable de principio a fin.
       </p>
+      <p>
+        El resultado: <strong>7 horas y 30 minutos de transmisión en vivo sin una sola interrupción</strong>, con colegios, familias y equipos siguiendo la jornada completa desde distintas regiones.
+      </p>
 
       <div class="article-figure-pair">
         <figure class="article-figure">
@@ -178,6 +181,21 @@ const articleSchema = {
           decoding="async"
         />
         <figcaption class="article-figcaption">El equipo DAR2 en terreno, operando la dirección en vivo y la señal a pantalla.</figcaption>
+      </figure>
+
+      <figure class="article-figure article-video-figure">
+        <div class="article-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/0_LiOtC99Aw"
+            title="Streaming en vivo de la final de la Liga Chilena de Robótica — DAR2"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption class="article-figcaption">
+          Transmisión completa: 7 horas y 30 minutos en vivo, sin interrupciones. <a href="https://www.youtube.com/watch?v=0_LiOtC99Aw" target="_blank" rel="noopener noreferrer" class="article-inline-link">Ver en YouTube →</a>
+        </figcaption>
       </figure>
     </section>
 
@@ -242,6 +260,8 @@ const articleSchema = {
   .article-figcaption { font-size: 13px; line-height: 1.5; color: #666; margin-top: 10px; text-align: center; }
   .article-inline-link { color: #E63E00; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
   .article-inline-link:hover { color: #FF4500; }
+  .article-video { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: #000; }
+  .article-video iframe { display: block; width: 100%; height: 100%; border: 0; }
 
   .article-figure-pair {
     display: grid;
