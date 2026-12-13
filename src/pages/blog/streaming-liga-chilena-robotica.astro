@@ -83,7 +83,7 @@ const articleSchema = {
     <section class="article-section" id="el-desafio">
       <h2>El desafío técnico: capturar precisión a alta velocidad</h2>
       <p>
-        La final de la <strong>Liga Chilena de Robótica</strong> se realizó el <strong>12 de diciembre de 2026</strong> y reunió a más de 25 colegios de distintas regiones de Chile. Los equipos compitieron en pruebas de <strong>seguimiento de línea</strong> para definir a los representantes nacionales en México y Colombia.
+        La final de la <a href="https://torneorobotica.cl/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Liga Chilena de Robótica</strong></a>, organizada por <a href="https://neoeduca.cl/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>NeoEduca</strong></a>, se realizó el <strong>12 de diciembre de 2026</strong> en las instalaciones de <a href="https://www.precision.tech/cl/" target="_blank" rel="noopener noreferrer" class="article-inline-link"><strong>Precision</strong></a>, uno de los patrocinadores del torneo. Reunió a más de 25 colegios de distintas regiones de Chile, que compitieron en pruebas de <strong>seguimiento de línea</strong> para definir a los representantes nacionales en México y Colombia.
       </p>
       <p>
         En competencias tecnológicas, el mayor reto para un productor de eventos es la <strong>visibilidad</strong>. Los robots son pequeños, se mueven rápido y dependen de calibraciones milimétricas de luz. Si el público presencial o la audiencia conectada desde regiones no ve el recorrido exacto sobre la pista, el evento pierde impacto.
@@ -183,20 +183,12 @@ const articleSchema = {
         <figcaption class="article-figcaption">El equipo DAR2 en terreno, operando la dirección en vivo y la señal a pantalla.</figcaption>
       </figure>
 
-      <figure class="article-figure article-video-figure">
-        <div class="article-video">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/0_LiOtC99Aw"
-            title="Streaming en vivo de la final de la Liga Chilena de Robótica — DAR2"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <figcaption class="article-figcaption">
-          Transmisión completa: 7 horas y 30 minutos en vivo, sin interrupciones. <a href="https://www.youtube.com/watch?v=0_LiOtC99Aw" target="_blank" rel="noopener noreferrer" class="article-inline-link">Ver en YouTube →</a>
-        </figcaption>
-      </figure>
+      <div class="article-video-cta">
+        <a href="https://www.youtube.com/watch?v=0_LiOtC99Aw&t=8064s" target="_blank" rel="noopener noreferrer" class="article-video-btn">
+          ▶ Ver la transmisión completa en YouTube
+        </a>
+        <span class="article-video-note">7 horas y 30 minutos en vivo, sin interrupciones · enlace directo desde el minuto 2:14:24</span>
+      </div>
     </section>
 
     <section class="article-section" id="corporativo">
@@ -260,8 +252,10 @@ const articleSchema = {
   .article-figcaption { font-size: 13px; line-height: 1.5; color: #666; margin-top: 10px; text-align: center; }
   .article-inline-link { color: #E63E00; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
   .article-inline-link:hover { color: #FF4500; }
-  .article-video { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 9; background: #000; }
-  .article-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .article-video-cta { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 8px 0 40px; text-align: center; }
+  .article-video-btn { display: inline-flex; align-items: center; gap: 8px; background: #FF4500; color: #fff; font-size: 15px; font-weight: 700; padding: 14px 26px; border-radius: 12px; text-decoration: none; transition: background 0.2s ease, transform 0.2s ease; }
+  .article-video-btn:hover { background: #E63E00; color: #fff; transform: translateY(-2px); }
+  .article-video-note { font-size: 13px; color: #666; }
 
   .article-figure-pair {
     display: grid;
