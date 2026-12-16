@@ -64,6 +64,26 @@ export const enlacesInternos = {
             meta: 'Caso de éxito · 2022',
           },
           {
+            href: '/blog/streaming-multicamara-seminario-u-de-chile/',
+            anchor: 'Streaming multicámara para seminarios: caso U. de Chile',
+            meta: 'Artículo · 6 min',
+          },
+          {
+            href: '/blog/streaming-subasta-hibrida-juan-salinas/',
+            anchor: 'Subasta híbrida con streaming en vivo: Juan Salinas Lyon',
+            meta: 'Artículo · 7 min',
+          },
+          {
+            href: '/blog/streaming-xi-congreso-agroecologia-santiago/',
+            anchor: 'Streaming de congresos en Santiago: caso SOCLA Chile',
+            meta: 'Artículo · 6 min',
+          },
+          {
+            href: '/blog/produccion-audiovisual-streaming-eda/',
+            anchor: 'Producción audiovisual y streaming B2B para EDA',
+            meta: 'Artículo · 7 min',
+          },
+          {
             href: '/portafolio/',
             anchor: 'Portafolio de streaming y producción audiovisual para empresas',
             meta: 'Portafolio',
@@ -153,6 +173,16 @@ export const enlacesInternos = {
             href: '/casos/circuito-cerrado-la-mar/',
             anchor: 'Multicámara en vivo para La Mar con pantallas LED y baja latencia',
             meta: 'Caso de éxito · 2026',
+          },
+          {
+            href: '/blog/streaming-multicamara-seminario-u-de-chile/',
+            anchor: 'Streaming multicámara para seminarios: caso U. de Chile',
+            meta: 'Artículo · 6 min',
+          },
+          {
+            href: '/blog/streaming-xi-congreso-agroecologia-santiago/',
+            anchor: 'Streaming de congresos en Santiago: caso SOCLA Chile',
+            meta: 'Artículo · 6 min',
           },
           {
             href: '/portafolio/',
