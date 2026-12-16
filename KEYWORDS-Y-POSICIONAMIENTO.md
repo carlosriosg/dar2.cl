@@ -88,7 +88,7 @@ La gente NO solo busca "streaming corporativo". Busca muchas variantes:
 
 ---
 
-### 03 · CIRCUITO CERRADO — `/servicios/circuito-cerrado/`
+### 03 · CIRCUITO CERRADO — `/servicios/multicamara/`
 **Title actual:** "Circuito cerrado CCTV para eventos corporativos" 🔴 **PROBLEMA GRAVE**
 
 ❌ **"Circuito cerrado" y "CCTV" en Chile = CÁMARAS DE SEGURIDAD/VIGILANCIA.** Quien busca eso quiere seguridad, no producción de eventos. Con este naming vas a:

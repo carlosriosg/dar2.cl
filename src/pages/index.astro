@@ -359,7 +359,7 @@ const clienteUrls: Record<string, string> = {
             <div class="home-svc-img">
               <div class="home-svc-img-inner">
                 <Picture
-                  src={`/images/servicios/${s.slug}-card.jpg`}
+                  src={`/images/servicios/${s.assetSlug ?? s.slug}-card.jpg`}
                   alt={s.title}
                   width="730"
                   height="544"
@@ -995,36 +995,39 @@ const clienteUrls: Record<string, string> = {
   document.addEventListener('astro:page-load', initHeroGallery);
   initHeroGallery();
 
-  // Stats counter animation: cuenta desde 0 al valor real al entrar en viewport
+  // Stats counter animation: el HTML ya trae la cifra final (SEO/no-JS). Se
+  // mantiene visible hasta que la cifra entra en viewport y recien ahi se anima
+  // desde 0. No se escribe "0" antes de esa condicion: si el observer no dispara
+  // (capturas full-page, pestaña en segundo plano, navegador sin
+  // IntersectionObserver) quedan los valores reales, nunca un "0+" clavado.
   function initCounters() {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     document.querySelectorAll('[data-count]').forEach(el => {
       if (el.dataset.countReady === '1') return; // evita doble init (astro:page-load + llamada directa)
       el.dataset.countReady = '1';
 
       const target = Number(el.dataset.count);
       const suffix = el.dataset.suffix || '';
+      if (!Number.isFinite(target) || reducedMotion || !('IntersectionObserver' in window)) return;
+
       const duration = 1800;
       let started = false;
 
-      // SEO / no-JS: el HTML ya trae la cifra real (ej. "15+"). Solo con JS activo
-      // la ponemos en 0 para animar la cuenta; los crawlers sin JS leen la cifra real.
-      el.textContent = '0' + suffix;
-
       const observer = new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting && !started) {
-          started = true;
-          const start = performance.now();
-          function update() {
-            const elapsed = performance.now() - start;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(eased * target);
-            el.textContent = current + suffix;
-            if (progress < 1) requestAnimationFrame(update);
-          }
-          requestAnimationFrame(update);
-          observer.unobserve(el);
+        if (!entry.isIntersecting || started) return;
+        started = true;
+        const start = performance.now();
+        function update() {
+          const elapsed = performance.now() - start;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.round(eased * target);
+          el.textContent = current + suffix;
+          if (progress < 1) requestAnimationFrame(update);
         }
+        requestAnimationFrame(update);
+        observer.unobserve(el);
       }, { threshold: 0.5 });
       observer.observe(el);
     });

@@ -121,7 +121,7 @@ export const enlacesInternos = {
     ],
   },
 
-  'circuito-cerrado': {
+  'multicamara': {
     titulo: 'Multicámara para eventos: guías y cobertura real',
     intro:
       'Cómo se planifica una cobertura multicámara con pantallas IMAG y en qué se diferencia de un streaming tradicional.',

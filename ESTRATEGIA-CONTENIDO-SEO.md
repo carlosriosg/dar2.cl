@@ -84,7 +84,7 @@ Google rankea una URL específica por keyword específica. Una sola página de "
 6. **Blog:** "¿Cuánto cuesta un streaming de evento en Chile?".
 
 ### Ola 3 — Diferenciación técnica
-7. Reforzar `/servicios/circuito-cerrado/` con "multicámara/cámaras PTZ para congreso".
+7. Reforzar `/servicios/multicamara/` con "multicámara/cámaras PTZ para congreso".
 8. Reforzar `/servicios/redes-sociales/` con "productora de reels / reels con voceros".
 
 ### Táctica transversal: casos como páginas indexables

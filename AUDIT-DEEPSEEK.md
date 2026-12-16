@@ -400,7 +400,7 @@
   - Live Shopping: https://dar2.cl/servicios/live-shopping/
   - Videos Corporativos: https://dar2.cl/servicios/videos-corporativos/
   - Estudio Virtual: https://dar2.cl/servicios/estudio-virtual/
-  - Circuito Cerrado: https://dar2.cl/servicios/circuito-cerrado/
+  - Circuito Cerrado: https://dar2.cl/servicios/multicamara/
   - Estrategias Digitales: https://dar2.cl/servicios/estrategias-digitales/
   - Redes Sociales: https://dar2.cl/servicios/redes-sociales/
   - Filtros AR: https://dar2.cl/servicios/filtros-ar/

@@ -209,7 +209,10 @@ export const servicios = [
     ],
   },
   {
-    slug: 'circuito-cerrado',
+    slug: 'multicamara',
+    // La ruta publica es /servicios/multicamara/; las imagenes conservan el
+    // nombre legado para no romper URLs de assets ya indexadas o cacheadas.
+    assetSlug: 'circuito-cerrado',
     num: '03',
     title: 'Multicámara para Eventos',
     shortDesc: 'Multicámara, pantallas IMAG y streaming del evento.',

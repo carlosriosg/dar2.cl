@@ -104,7 +104,7 @@ const faqJsonLd = {
           {s.featured && <span class="svc-badge">{s.badgeText ?? 'TENDENCIA'}</span>}
           <div class="svc-img-box">
             <Picture
-              src={`/images/servicios/${s.slug}-card.jpg`}
+              src={`/images/servicios/${s.assetSlug ?? s.slug}-card.jpg`}
               alt={s.title}
               width="730"
               height="544"
@@ -144,7 +144,7 @@ const faqJsonLd = {
         <p class="text-sm text-[#666] leading-relaxed mb-4">Streaming de juntas, lanzamientos y congresos, más cobertura multicámara con proyección a pantallas (IMAG). Enlaces redundantes para que nada falle en vivo.</p>
         <a href="/servicios/streaming/" class="text-sm font-semibold text-[#FF4500] hover:text-[#C53700] transition-colors">Ver Streaming →</a>
         <span class="mx-2 text-[#666]">·</span>
-        <a href="/servicios/circuito-cerrado/" class="text-sm font-semibold text-[#FF4500] hover:text-[#C53700] transition-colors">Multicámara →</a>
+        <a href="/servicios/multicamara/" class="text-sm font-semibold text-[#FF4500] hover:text-[#C53700] transition-colors">Multicámara →</a>
       </div>
       <div class="svc-taxo-card">
         <p class="svc-taxo-num">03</p>

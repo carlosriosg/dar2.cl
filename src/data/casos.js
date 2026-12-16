@@ -29,8 +29,8 @@ export const casos = [
     excerpt: 'Circuito cerrado multicámara en Espacio Riesco para el congreso Expo Family 2024: 3 cámaras PTZ robóticas, switcher broadcast de baja latencia, audio desde consola y respaldo master del evento.',
     year: 2024,
     sector: 'Congresos / Eventos',
-    service: 'Circuito Cerrado (CCTV)',
-    servicios: ['circuito-cerrado'],
+    service: 'Multicámara para Eventos',
+    servicios: ['multicamara'],
     image: '/images/casos/expo-family-2024-espacio-riesco/escenario.jpg',
   },
   {
@@ -69,8 +69,8 @@ export const casos = [
     excerpt: 'Circuito cerrado multicámara de baja latencia para eventos: despliegue SDI/NDI, cámara cenital y switcher digital proyectando el showcooking en pantallas LED en vivo.',
     year: 2026,
     sector: 'Gastronomía',
-    service: 'Circuito Cerrado (CCTV)',
-    servicios: ['circuito-cerrado'],
+    service: 'Multicámara para Eventos',
+    servicios: ['multicamara'],
     image: '/images/casos/circuito-cerrado-la-mar/ambiente-salones.jpg',
   },
   {

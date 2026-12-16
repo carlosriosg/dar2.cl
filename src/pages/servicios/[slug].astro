@@ -18,6 +18,10 @@ export function getStaticPaths() {
 
 const { servicio: s } = Astro.props;
 
+// Assets con nombre legado (ej. multicamara -> circuito-cerrado) para no
+// romper URLs de imagenes ya indexadas/cacheadas.
+const assetSlug = s.assetSlug ?? s.slug;
+
 // Map slug → tipo field in portafolio .md files
 const slugToTipo = {
   'videos-corporativos': 'corporativo',
@@ -51,7 +55,7 @@ const serviceJsonLd = JSON.stringify({
   provider: { '@id': 'https://dar2.cl/#organization' },
   areaServed: { '@type': 'Country', 'name': 'Chile' },
   description: s.seoDescription ?? s.description,
-  image: `https://dar2.cl/images/servicios/${s.slug}.jpg`,
+  image: `https://dar2.cl/images/servicios/${assetSlug}.jpg`,
   serviceType: s.serviceType ?? s.title,
 });
 
@@ -80,7 +84,7 @@ const breadcrumbs = [
 const relacionadosMap = {
   'streaming': ['live-shopping', 'podcast', 'estudio-virtual'],
   'live-shopping': ['streaming', 'videos-corporativos', 'redes-sociales'],
-  'circuito-cerrado': ['streaming', 'estudio-virtual', 'videos-corporativos'],
+  'multicamara': ['streaming', 'estudio-virtual', 'videos-corporativos'],
   'estudio-virtual': ['streaming', 'videos-corporativos', 'filtros-ar'],
   'videos-corporativos': ['estudio-virtual', 'podcast', 'redes-sociales'],
   'estrategias-digitales': ['redes-sociales', 'videos-corporativos', 'podcast'],
@@ -98,7 +102,7 @@ const serviciosRelacionados = relacionadosSlugs
   description={s.seoDescription ?? s.description}
   canonicalURL={`https://dar2.cl/servicios/${s.slug}/`}
   breadcrumbs={breadcrumbs}
-  preloadImage={`/images/servicios/${s.slug}.webp`}
+  preloadImage={`/images/servicios/${assetSlug}.webp`}
   ogImage={`/og/service-${s.slug}.jpg`}
 >
   <Fragment slot="head">
@@ -126,7 +130,7 @@ const serviciosRelacionados = relacionadosSlugs
       </div>
       <div class="rounded-[16px] overflow-hidden aspect-video bg-[#eaeaea]">
         <Picture
-          src={`/images/servicios/${s.slug}.jpg`}
+          src={`/images/servicios/${assetSlug}.jpg`}
           alt={`${s.title} — DAR2 Servicios Audiovisuales`}
           class="w-full h-full object-cover"
           width="800"

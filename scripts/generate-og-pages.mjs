@@ -22,7 +22,9 @@ mkdirSync(SALIDA, { recursive: true });
 
 const tareas = [
   ...servicios.map((s) => ({
-    origen: join(PUBLIC, 'images', 'servicios', `${s.slug}.jpg`),
+    // La imagen fuente puede conservar un nombre legado (assetSlug); la OG se
+    // nombra con la ruta publica actual del servicio.
+    origen: join(PUBLIC, 'images', 'servicios', `${s.assetSlug ?? s.slug}.jpg`),
     destino: join(SALIDA, `service-${s.slug}.jpg`),
     etiqueta: `servicio/${s.slug}`,
   })),

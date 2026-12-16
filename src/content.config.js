@@ -13,7 +13,7 @@ const portafolio = defineCollection({
       'corporativo',
       'streaming',
       'live-shopping',
-      'circuito-cerrado',
+      'multicamara',
       'estudio-virtual',
       'estrategias-digitales',
       'redes-sociales',
