@@ -56,7 +56,7 @@ export const servicios = [
     ],
     ctaTitle: '¿Tienes un evento en puerta?',
     featured: false,
-    seoTitle: 'Streaming para Eventos Corporativos en Santiago | DAR2',
+    seoTitle: 'Streaming Corporativo en Santiago | Sin Caídas | DAR2',
     seoDescription: 'Streaming para eventos corporativos en Santiago: multicámara, enlace redundante y transmisión en vivo sin caídas. Cotiza tu evento en 48h.',
     relatedCases: [
       {
@@ -268,8 +268,8 @@ export const servicios = [
     ],
     ctaTitle: '¿Evento corporativo a la vista?',
     featured: false,
-    seoTitle: 'Multicámara, pantallas y streaming para eventos',
-    seoDescription: 'Multicámara para eventos en Santiago: pantallas LED e IMAG, cámaras robóticas PTZ y streaming para congresos, seminarios y shows en vivo. Cotiza en 48h.',
+    seoTitle: 'Multicámara y pantallas IMAG para eventos en Santiago | DAR2',
+    seoDescription: 'Multicámara para eventos en Santiago: pantallas LED e IMAG, cámaras robóticas PTZ y cobertura en vivo para congresos, seminarios y shows. Cotiza en 48h.',
     serviceType: 'Registro audiovisual con multicámaras robóticas',
     faqs: [
       {
@@ -447,8 +447,8 @@ export const servicios = [
     ],
     ctaTitle: '¿Tienes un video que quieres contar?',
     featured: false,
-    seoTitle: 'Video Corporativo en Santiago para empresas',
-    seoDescription: 'Videos corporativos en Santiago: institucionales, de valores, cultura y producto. Dirección creativa, cámara cinema Z CAM E2-S6 y postproducción completa.',
+    seoTitle: 'Video Corporativo en Santiago | Productora | DAR2',
+    seoDescription: 'Videos corporativos en Santiago: institucionales, de valores y producto. Dirección creativa, cámara cinema y postproducción completa. Cotiza en 48h.',
     relatedCases: [
       {
         title: 'Sala de Bombas Tipo Contenedor · VOGT',
@@ -556,7 +556,7 @@ export const servicios = [
     ctaTitle: '¿Necesitas un plan digital con respaldo de producción?',
     featured: false,
     seoTitle: 'Estrategia de Contenido Audiovisual en Santiago',
-    seoDescription: 'Estrategia de contenido audiovisual con producción interna. Planes de comunicación, diagnóstico digital y calendario editorial alineado a tu marca.',
+    seoDescription: 'Estrategia de contenido audiovisual con producción interna: diagnóstico digital, plan de comunicación y calendario editorial. Cotiza en 48h.',
     serviceType: 'Estrategia y producción de contenido digital',
     faqs: [
       {
@@ -639,7 +639,7 @@ export const servicios = [
     ctaTitle: '¿Tu marca necesita presencia en redes?',
     featured: false,
     seoTitle: 'Productora de Reels: Instagram, TikTok y LinkedIn',
-    seoDescription: 'Productora de reels en Santiago: cápsulas y videos verticales para Instagram, TikTok y LinkedIn, con dirección de ejecutivos y postproducción ágil.',
+    seoDescription: 'Productora de reels en Santiago: cápsulas verticales para Instagram, TikTok y LinkedIn, con dirección de ejecutivos y postproducción ágil. Cotiza en 48h.',
     serviceType: 'Producción de contenido para redes sociales',
     faqs: [
       {

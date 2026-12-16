@@ -763,6 +763,13 @@ const clienteUrls: Record<string, string> = {
           if (res.ok) {
             leadStatus.className = 'text-sm font-medium mt-3 p-3 rounded-lg bg-[#ecfdf5] text-[#065f46] border-l-[3px] border-[#10b981]';
             leadStatus.textContent = '✓ Mensaje enviado. Te responderemos en menos de 48h hábiles.';
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'generate_lead', {
+                form_id: 'lead-form',
+                page_path: window.location.pathname,
+                method: 'web3forms',
+              });
+            }
             leadForm.reset();
           } else {
             throw new Error(`HTTP ${res.status}`);
